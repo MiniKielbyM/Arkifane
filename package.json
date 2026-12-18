@@ -1,6 +1,7 @@
 {
   "type": "module",
   "dependencies": {
+    "progress": "^2.0.3",
     "usb": "^3.3.1"
   }
 }
